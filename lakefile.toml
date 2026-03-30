@@ -1,0 +1,10 @@
+name = "HegelLean"
+version = "0.1.0"
+defaultTargets = ["HegelLean"]
+
+[[lean_lib]]
+name = "HegelLean"
+
+[[lean_exe]]
+name = "examples"
+root = "Examples.Basic"
